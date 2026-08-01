@@ -1,0 +1,14 @@
+research_task:
+  description: >
+    Conduct thorough research about {topic}.
+    Use web search to find recent, credible information.
+    Make sure you include the most relevant and useful information
+    about current developments in {topic}.
+
+  expected_output: >
+    A markdown report with clear sections covering key trends,
+    notable tools or companies, and implications.
+    Aim for 800-1200 words.
+
+  agent: researcher
+  output_file: output/report.md
